@@ -1,0 +1,79 @@
+.bg-navbar {
+	background-color: #17a2b8 !important;
+}
+
+.hero-section {
+	background-image: url("../img/img_properties/sepatu.jpg");
+	background-color: #333;
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+	color: #333;
+	padding: 100px 0;
+	text-align: center;
+}
+
+.hero-section .container {
+	max-width: 800px;
+}
+
+.hero-section h1 {
+	font-size: 2.5rem;
+	font-weight: 700;
+	color: white;
+}
+
+.hero-section p {
+	font-size: 1.2rem;
+	color: whitesmoke;
+	margin-bottom: 30px;
+}
+
+.btn-custom {
+	background-color: #ffa500;
+	color: white;
+	padding: 10px 20px;
+	border-radius: 30px;
+	font-weight: bold;
+}
+
+.btn-custom:hover {
+	background-color: #e69500;
+}
+
+.service-card {
+	background-color: #007bff;
+	border-radius: 8px;
+	box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+	padding: 15px;
+	transition: transform 0.2s;
+	height: 100%;
+	/* Tambahkan ini agar semua card memiliki tinggi yang sama */
+}
+
+.service-card:hover {
+	transform: translateY(-5px);
+}
+
+.circle-icon {
+	overflow: hidden;
+	border-radius: 8px;
+	margin-bottom: 15px;
+}
+
+.circle-icon img {
+	width: 100%;
+	height: 200px;
+	/* Tetapkan tinggi tetap untuk gambar */
+	object-fit: cover;
+	/* Pastikan gambar terpotong secara proporsional */
+}
+
+h5 {
+	margin-bottom: 15px;
+}
+
+button {
+	width: 100%;
+	/* Supaya tombol mengisi penuh card */
+}
